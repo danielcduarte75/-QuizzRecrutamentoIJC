@@ -1,0 +1,119 @@
+.container {
+    max-width: 1400px;
+}
+
+.title {
+    margin-bottom: 0.5rem;
+    color: #1a202c;
+}
+
+.subtitle {
+    color: #718096;
+    margin-bottom: 2rem;
+}
+
+.loading,
+.empty {
+    text-align: center;
+    padding: 4rem;
+    background: white;
+    border-radius: 0.5rem;
+    border: 1px solid #e2e8f0;
+    color: #718096;
+}
+
+.tableWrapper {
+    overflow-x: auto;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 0.5rem;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    min-width: 900px;
+}
+
+.table th,
+.table td {
+    padding: 0.75rem 1rem;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.table th {
+    background: #f8fafc;
+    font-weight: 600;
+    color: #4a5568;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    white-space: nowrap;
+}
+
+.scoreHeader {
+    text-align: center !important;
+    min-width: 60px;
+}
+
+.table tbody tr:hover {
+    background: #f8fafc;
+}
+
+.name {
+    font-weight: 600;
+    color: #1a202c;
+}
+
+.email {
+    color: #718096;
+    font-size: 0.875rem;
+}
+
+.archetype {
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    background: var(--primary-light);
+    color: var(--primary-dark);
+    border-radius: 1rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.scoreCell {
+    text-align: center;
+}
+
+.scoreBar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 28px;
+    background: linear-gradient(90deg, var(--primary) var(--score), #e2e8f0 var(--score));
+    border-radius: 0.25rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #1a202c;
+}
+
+.viewBtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    padding: 0.5rem 0.75rem;
+    background: #edf2f7;
+    color: #4a5568;
+    border-radius: 0.25rem;
+    text-decoration: none;
+    font-size: 0.75rem;
+    font-weight: 500;
+    transition: background 0.15s;
+}
+
+.viewBtn:hover {
+    background: var(--primary);
+    color: white;
+}

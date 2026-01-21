@@ -1,0 +1,1289 @@
+{
+  "questions": [
+    {
+      "category": "Time Management",
+      "text": "Tens um exame difícil amanhã, mas um cliente pediu uma alteração urgente para entregar hoje até às 23h59. A equipa está ocupada.",
+      "options": [
+        {
+          "label": "Foco no estudo. A universidade é a prioridade.",
+          "value": "option_1"
+        },
+        {
+          "label": "Faço o trabalho \"a despachar\" para me livrar disso.",
+          "value": "option_2"
+        },
+        {
+          "label": "Organizo o tempo: estudo até às 21h, foco total no cliente a seguir. O trabalho aparece feito.",
+          "value": "option_3"
+        },
+        {
+          "label": "Peço a alguém de fora para fazer.",
+          "value": "option_4"
+        }
+      ],
+      "order": 1769030268351,
+      "active": true,
+      "id": "22e1e3eb-961e-4cde-af64-1dfc2515dd20",
+      "createdAt": "2026-01-21T21:17:48.395Z",
+      "updatedAt": "2026-01-21T21:26:38.146Z"
+    },
+    {
+      "category": "Conflict Resolution",
+      "text": "Numa reunião, o cliente diz que o trabalho da equipa não serve para nada e está irritado.",
+      "options": [
+        {
+          "label": "Discuto e provo tecnicamente que ele está errado.",
+          "value": "option_1"
+        },
+        {
+          "label": "Fico calado.",
+          "value": "option_2"
+        },
+        {
+          "label": "Escuto, valido a frustração dele e sugiro rever os pontos críticos calmamente no fim.",
+          "value": "option_3"
+        },
+        {
+          "label": "Peço desculpa e prometo refazer tudo.",
+          "value": "option_4"
+        }
+      ],
+      "order": 1769030306698,
+      "active": true,
+      "id": "81a983a1-655b-46a7-b9fe-cdf2ac96d6de",
+      "createdAt": "2026-01-21T21:18:26.708Z",
+      "updatedAt": "2026-01-21T21:26:53.950Z"
+    }
+  ],
+  "candidates": [
+    {
+      "id": "55c5b3d1-18be-465f-858a-f363e6b58670",
+      "name": "Daniel",
+      "email": "danielcduarte75@gmail.com",
+      "reportId": "60bfa650-934b-49e2-8617-9ea93957ac1e",
+      "createdAt": "2026-01-21T20:04:16.979Z"
+    },
+    {
+      "id": "35b5611e-1b62-45c3-97ae-b9833883056d",
+      "name": "João",
+      "email": "joao@gmail.com",
+      "reportId": "3be6f58a-5c77-41a0-9e1f-bfdc6934308f",
+      "createdAt": "2026-01-21T20:17:48.167Z"
+    },
+    {
+      "id": "45b927aa-1af3-4610-aa46-2b68a1635904",
+      "name": "Antonio",
+      "email": "antonio@gmail.com",
+      "reportId": "f69dbb3a-5538-4a06-910d-8b8f21dad058",
+      "createdAt": "2026-01-21T21:18:55.739Z"
+    },
+    {
+      "id": "8102e9a3-fa1f-4471-8c25-2a114b3e008d",
+      "name": "Zé",
+      "email": "ze@gmail.com",
+      "reportId": "d131d209-0e7f-409c-9016-c3872fa57d0b",
+      "createdAt": "2026-01-21T21:23:52.092Z"
+    },
+    {
+      "id": "59181104-caf0-4e52-80f2-5d05430d30ea",
+      "name": "teste",
+      "email": "tete@emial.com",
+      "reportId": "90fe5837-dce5-4631-b771-6df208109279",
+      "createdAt": "2026-01-21T21:27:10.026Z"
+    },
+    {
+      "id": "7d4e2a6e-f124-4906-9129-85b724ae65bb",
+      "name": "teste2",
+      "email": "teste@gmail.com",
+      "reportId": "bb6d5e15-9ef1-412a-8b51-215f10c25720",
+      "createdAt": "2026-01-21T21:30:06.339Z"
+    },
+    {
+      "id": "e3abd3d8-eed1-4513-ad46-d0208af3c5c8",
+      "name": "teste3",
+      "email": "teste3@a.c",
+      "reportId": "4e90cd6e-572c-4a0c-8334-6a07b667680f",
+      "createdAt": "2026-01-21T21:30:46.441Z"
+    },
+    {
+      "id": "e4632345-f731-4467-b2c5-24272979a9ab",
+      "name": "teste4",
+      "email": "teste4@a.c",
+      "reportId": "4ec8a4de-24e1-4548-a1a1-38682a867e78",
+      "createdAt": "2026-01-21T22:10:41.873Z"
+    },
+    {
+      "id": "0713510e-ad9d-4f18-a6b4-4542e313f63a",
+      "name": "TESTE5",
+      "email": "teste@a.a",
+      "reportId": "1bab5aef-5860-4dc3-b882-ef74d64603f0",
+      "createdAt": "2026-01-21T22:17:05.512Z"
+    },
+    {
+      "id": "3bb7b403-7b5d-42be-ad80-871842bcffa8",
+      "name": "Teste 5",
+      "email": "teste5@w.w",
+      "reportId": "55ae6b7f-a6d6-457f-a76f-b017f03d6fe2",
+      "createdAt": "2026-01-21T22:28:04.068Z"
+    },
+    {
+      "id": "09970bdf-0c84-4806-9389-60ee9dc43268",
+      "name": "Teste 5",
+      "email": "teste5@w.w",
+      "reportId": "bc9e726c-2385-4cde-adce-aec738dad3b5",
+      "createdAt": "2026-01-21T22:28:04.126Z"
+    },
+    {
+      "id": "354cd64c-bcb2-44e3-9858-03af7b8135d3",
+      "name": "teste6",
+      "email": "teste6@mail.c",
+      "reportId": "0302de3f-46ad-458d-8089-fb8ff6674cdc",
+      "createdAt": "2026-01-21T22:31:33.020Z"
+    },
+    {
+      "id": "9840abd0-bc45-480c-aa69-606da5f2b37e",
+      "name": "teste6",
+      "email": "teste6@mail.c",
+      "reportId": "0b2a1ea0-e22f-4a10-bb98-cda76b69f288",
+      "createdAt": "2026-01-21T22:31:33.219Z"
+    },
+    {
+      "id": "cad01a19-d2c0-4ba3-a018-1911d18c5c04",
+      "name": "teste7",
+      "email": "teste7@a.2",
+      "reportId": "d0bff0d9-949a-4a49-91db-eb84d95d2e77",
+      "createdAt": "2026-01-21T22:36:27.802Z"
+    },
+    {
+      "id": "a232c7bf-1fdf-4b30-af23-9e4e28b54a60",
+      "name": "teste7",
+      "email": "teste7@a.2",
+      "reportId": "2a655da9-6676-46b2-88cc-f3fbaadfd9e6",
+      "createdAt": "2026-01-21T22:36:28.007Z"
+    },
+    {
+      "id": "c44529d9-3a93-45d4-b4dc-d3c3bb62a58e",
+      "name": "teste8",
+      "email": "8@8.8",
+      "reportId": "b55c8f39-cc4b-43ff-833d-556760cdfaee",
+      "createdAt": "2026-01-21T22:39:09.186Z"
+    },
+    {
+      "id": "db8fbf6b-20f5-44d0-b114-41a8030e2483",
+      "name": "teste8",
+      "email": "8@8.8",
+      "reportId": "c84e4a90-acb5-4ffc-a0f2-8cec52184ba5",
+      "createdAt": "2026-01-21T22:39:09.261Z"
+    },
+    {
+      "id": "a5de98b6-7bde-48d2-aa98-101f74e14a4b",
+      "name": "9",
+      "email": "9@9",
+      "reportId": "191984a4-af47-48aa-8acf-68fb84a1c239",
+      "createdAt": "2026-01-21T22:40:44.076Z"
+    },
+    {
+      "id": "5e99c6b3-4c6b-44bb-88cd-eae347ac3b9b",
+      "name": "9",
+      "email": "9@9",
+      "reportId": "de6b8996-d4df-4880-9d88-0a307cad5a03",
+      "createdAt": "2026-01-21T22:40:44.278Z"
+    },
+    {
+      "id": "0d3feed7-8004-42bc-97e8-fdf1e0cff8d9",
+      "name": "a",
+      "email": "a@a",
+      "reportId": "52e22901-7f1f-49b6-ab87-98f18a3b4f51",
+      "createdAt": "2026-01-21T22:48:25.123Z"
+    },
+    {
+      "id": "4e33ecf5-5bd4-477e-8e37-d8137f699916",
+      "name": "a",
+      "email": "a@a",
+      "reportId": "71f18e5b-fd89-4d86-995a-6ee5d16b1220",
+      "createdAt": "2026-01-21T22:48:25.177Z"
+    },
+    {
+      "id": "328417c3-38b7-41f8-af5d-0d77256c56f0",
+      "name": "b",
+      "email": "b@b",
+      "reportId": "2d4f1e1d-9642-4766-b906-2a9974ed56b7",
+      "createdAt": "2026-01-21T22:50:29.618Z"
+    },
+    {
+      "id": "af51a0ec-ebf4-4270-81fe-0086d2eff18f",
+      "name": "b",
+      "email": "b@b",
+      "reportId": "49048ff2-7a5a-432d-9bd7-68879eeda4e5",
+      "createdAt": "2026-01-21T22:50:34.524Z"
+    }
+  ],
+  "reports": [
+    {
+      "id": "60bfa650-934b-49e2-8617-9ea93957ac1e",
+      "candidateId": "55c5b3d1-18be-465f-858a-f363e6b58670",
+      "status": "READY",
+      "scoreMap": "{\"1\":\"Aggressive\",\"2\":\"Reactive\",\"3\":\"Too Technical\",\"4\":\"Supportive\",\"5\":\"Indecisive\",\"6\":\"Undermining\",\"7\":\"Checkout\",\"8\":\"Passively Negative\",\"9\":\"Growth Mindset\",\"10\":\"Dishonest\"}",
+      "archetype": "Collaborator",
+      "createdAt": "2026-01-21T20:04:16.981Z"
+    },
+    {
+      "id": "3be6f58a-5c77-41a0-9e1f-bfdc6934308f",
+      "candidateId": "35b5611e-1b62-45c3-97ae-b9833883056d",
+      "status": "READY",
+      "scoreMap": "{\"1\":\"Aggressive\",\"2\":\"Pragmatic\",\"3\":\"Dismissive\",\"4\":\"Supportive\",\"5\":\"Indecisive\",\"6\":\"Undermining\",\"7\":\"Checkout\",\"8\":\"Passively Negative\",\"9\":\"Resistant\",\"10\":\"Inefficient\"}",
+      "archetype": "Collaborator",
+      "createdAt": "2026-01-21T20:17:48.169Z"
+    },
+    {
+      "id": "f69dbb3a-5538-4a06-910d-8b8f21dad058",
+      "candidateId": "45b927aa-1af3-4610-aa46-2b68a1635904",
+      "status": "READY",
+      "answers": {
+        "22e1e3eb-961e-4cde-af64-1dfc2515dd20": "option_3",
+        "81a983a1-655b-46a7-b9fe-cdf2ac96d6de": "option_3"
+      },
+      "archetype": "The Balanced Professional",
+      "summary": "Based on Antonio's responses, they demonstrate a balanced approach to work with an emphasis on collaboration and structured problem-solving. They show adaptability while maintaining focus on quality outcomes.",
+      "traits": [
+        {
+          "category": "Leadership",
+          "description": "Shows initiative when needed but comfortable in supportive roles",
+          "score": 66
+        },
+        {
+          "category": "Communication",
+          "description": "Clear and direct communicator who values transparency",
+          "score": 71
+        },
+        {
+          "category": "Teamwork",
+          "description": "Collaborative mindset with respect for team dynamics",
+          "score": 76
+        },
+        {
+          "category": "Problem Solving",
+          "description": "Methodical approach with attention to detail",
+          "score": 61
+        },
+        {
+          "category": "Adaptability",
+          "description": "Open to change while maintaining core principles",
+          "score": 56
+        }
+      ],
+      "strengths": [
+        "Strong team collaboration",
+        "Clear communication style",
+        "Quality-focused delivery"
+      ],
+      "areasToExplore": [
+        "Decision-making under pressure",
+        "Creative problem-solving"
+      ],
+      "cultureFitScore": 71,
+      "cultureFitNotes": "[Mock Analysis] Candidate shows potential alignment with IJC values, particularly in areas of quality and teamwork. Further interview recommended to assess innovation mindset.",
+      "createdAt": "2026-01-21T21:18:55.740Z"
+    },
+    {
+      "id": "d131d209-0e7f-409c-9016-c3872fa57d0b",
+      "candidateId": "8102e9a3-fa1f-4471-8c25-2a114b3e008d",
+      "status": "READY",
+      "answers": {
+        "22e1e3eb-961e-4cde-af64-1dfc2515dd20": "option_1",
+        "81a983a1-655b-46a7-b9fe-cdf2ac96d6de": "option_4"
+      },
+      "archetype": "The Balanced Professional",
+      "summary": "Based on Zé's responses, they demonstrate a balanced approach to work with an emphasis on collaboration and structured problem-solving. They show adaptability while maintaining focus on quality outcomes.",
+      "traits": [
+        {
+          "category": "Leadership",
+          "description": "Shows initiative when needed but comfortable in supportive roles",
+          "score": 66
+        },
+        {
+          "category": "Communication",
+          "description": "Clear and direct communicator who values transparency",
+          "score": 71
+        },
+        {
+          "category": "Teamwork",
+          "description": "Collaborative mindset with respect for team dynamics",
+          "score": 76
+        },
+        {
+          "category": "Problem Solving",
+          "description": "Methodical approach with attention to detail",
+          "score": 61
+        },
+        {
+          "category": "Adaptability",
+          "description": "Open to change while maintaining core principles",
+          "score": 56
+        }
+      ],
+      "strengths": [
+        "Strong team collaboration",
+        "Clear communication style",
+        "Quality-focused delivery"
+      ],
+      "areasToExplore": [
+        "Decision-making under pressure",
+        "Creative problem-solving"
+      ],
+      "cultureFitScore": 71,
+      "cultureFitNotes": "[Mock Analysis] Candidate shows potential alignment with IJC values, particularly in areas of quality and teamwork. Further interview recommended to assess innovation mindset.",
+      "createdAt": "2026-01-21T21:23:52.093Z"
+    },
+    {
+      "id": "90fe5837-dce5-4631-b771-6df208109279",
+      "candidateId": "59181104-caf0-4e52-80f2-5d05430d30ea",
+      "status": "READY",
+      "answers": {
+        "22e1e3eb-961e-4cde-af64-1dfc2515dd20": "option_1",
+        "81a983a1-655b-46a7-b9fe-cdf2ac96d6de": "option_2"
+      },
+      "archetype": "The Balanced Professional",
+      "summary": "Based on teste's responses, they demonstrate a balanced approach to work with an emphasis on collaboration and structured problem-solving. They show adaptability while maintaining focus on quality outcomes.",
+      "traits": [
+        {
+          "category": "Leadership",
+          "description": "Shows initiative when needed but comfortable in supportive roles",
+          "score": 66
+        },
+        {
+          "category": "Communication",
+          "description": "Clear and direct communicator who values transparency",
+          "score": 71
+        },
+        {
+          "category": "Teamwork",
+          "description": "Collaborative mindset with respect for team dynamics",
+          "score": 76
+        },
+        {
+          "category": "Problem Solving",
+          "description": "Methodical approach with attention to detail",
+          "score": 61
+        },
+        {
+          "category": "Adaptability",
+          "description": "Open to change while maintaining core principles",
+          "score": 56
+        }
+      ],
+      "strengths": [
+        "Strong team collaboration",
+        "Clear communication style",
+        "Quality-focused delivery"
+      ],
+      "areasToExplore": [
+        "Decision-making under pressure",
+        "Creative problem-solving"
+      ],
+      "cultureFitScore": 71,
+      "cultureFitNotes": "[Mock Analysis] Candidate shows potential alignment with IJC values, particularly in areas of quality and teamwork. Further interview recommended to assess innovation mindset.",
+      "createdAt": "2026-01-21T21:27:10.027Z"
+    },
+    {
+      "id": "bb6d5e15-9ef1-412a-8b51-215f10c25720",
+      "candidateId": "7d4e2a6e-f124-4906-9129-85b724ae65bb",
+      "status": "READY",
+      "answers": {
+        "22e1e3eb-961e-4cde-af64-1dfc2515dd20": "option_4",
+        "81a983a1-655b-46a7-b9fe-cdf2ac96d6de": "option_4"
+      },
+      "archetype": "The Adaptable Problem Solver",
+      "summary": "teste2 shows remarkable flexibility when facing challenges. They adapt quickly to changing circumstances while maintaining focus on achieving results.",
+      "traits": [
+        {
+          "category": "Leadership",
+          "description": "Shows strong initiative and natural leadership qualities",
+          "score": 71
+        },
+        {
+          "category": "Communication",
+          "description": "Effective communicator who values clarity",
+          "score": 47
+        },
+        {
+          "category": "Teamwork",
+          "description": "Highly collaborative with strong team-building skills",
+          "score": 73
+        },
+        {
+          "category": "Problem Solving",
+          "description": "Methodical problem-solver with attention to detail",
+          "score": 49
+        },
+        {
+          "category": "Adaptability",
+          "description": "Thrives in changing environments and embraces new challenges",
+          "score": 75
+        }
+      ],
+      "strengths": [
+        "Change management",
+        "Inclusive approach",
+        "Vision setting"
+      ],
+      "areasToExplore": [
+        "Developing problem solving skills",
+        "Developing communication skills"
+      ],
+      "cultureFitScore": 63,
+      "cultureFitNotes": "[Mock Analysis] Based on simulated analysis, teste2 shows moderate alignment with IJC values. Key strengths in adaptability and teamwork.",
+      "createdAt": "2026-01-21T21:30:06.340Z"
+    },
+    {
+      "id": "4e90cd6e-572c-4a0c-8334-6a07b667680f",
+      "candidateId": "e3abd3d8-eed1-4513-ad46-d0208af3c5c8",
+      "status": "READY",
+      "answers": {
+        "22e1e3eb-961e-4cde-af64-1dfc2515dd20": "option_1",
+        "81a983a1-655b-46a7-b9fe-cdf2ac96d6de": "option_1"
+      },
+      "archetype": "The Adaptable Problem Solver",
+      "summary": "teste3 shows remarkable flexibility when facing challenges. They adapt quickly to changing circumstances while maintaining focus on achieving results.",
+      "traits": [
+        {
+          "category": "Leadership",
+          "description": "Shows strong initiative and natural leadership qualities",
+          "score": 77
+        },
+        {
+          "category": "Communication",
+          "description": "Effective communicator who values clarity",
+          "score": 59
+        },
+        {
+          "category": "Teamwork",
+          "description": "Highly collaborative with strong team-building skills",
+          "score": 91
+        },
+        {
+          "category": "Problem Solving",
+          "description": "Exceptional analytical skills with creative solutions",
+          "score": 73
+        },
+        {
+          "category": "Adaptability",
+          "description": "Adapts to change while maintaining core principles",
+          "score": 55
+        }
+      ],
+      "strengths": [
+        "Inclusive approach",
+        "Vision setting",
+        "Root cause analysis"
+      ],
+      "areasToExplore": [
+        "Developing communication skills",
+        "Developing adaptability skills"
+      ],
+      "cultureFitScore": 71,
+      "cultureFitNotes": "[Mock Analysis] Based on simulated analysis, teste3 shows strong alignment with IJC values. Key strengths in teamwork and leadership.",
+      "createdAt": "2026-01-21T21:30:46.442Z"
+    },
+    {
+      "id": "4ec8a4de-24e1-4548-a1a1-38682a867e78",
+      "candidateId": "e4632345-f731-4467-b2c5-24272979a9ab",
+      "status": "READY",
+      "answers": {
+        "22e1e3eb-961e-4cde-af64-1dfc2515dd20": "option_3",
+        "81a983a1-655b-46a7-b9fe-cdf2ac96d6de": "option_3"
+      },
+      "archetype": "The Detail-Oriented Analyst",
+      "summary": "teste4 excels at careful examination and structured problem-solving. They bring precision and thoroughness to every task, ensuring high-quality outcomes.",
+      "traits": [
+        {
+          "category": "Leadership",
+          "description": "Shows strong initiative and natural leadership qualities",
+          "score": 82
+        },
+        {
+          "category": "Communication",
+          "description": "Effective communicator who values clarity",
+          "score": 69
+        },
+        {
+          "category": "Teamwork",
+          "description": "Works well with others and respects team dynamics",
+          "score": 56
+        },
+        {
+          "category": "Problem Solving",
+          "description": "Exceptional analytical skills with creative solutions",
+          "score": 93
+        },
+        {
+          "category": "Adaptability",
+          "description": "Thrives in changing environments and embraces new challenges",
+          "score": 80
+        }
+      ],
+      "strengths": [
+        "Creative solutions",
+        "Team motivation",
+        "Quick learning"
+      ],
+      "areasToExplore": [
+        "Developing communication skills",
+        "Developing teamwork skills"
+      ],
+      "cultureFitScore": 76,
+      "cultureFitNotes": "[Mock Analysis] Based on simulated analysis, teste4 shows strong alignment with IJC values. Key strengths in problem solving and leadership.",
+      "createdAt": "2026-01-21T22:10:41.873Z"
+    },
+    {
+      "id": "1bab5aef-5860-4dc3-b882-ef74d64603f0",
+      "candidateId": "0713510e-ad9d-4f18-a6b4-4542e313f63a",
+      "status": "READY",
+      "answers": {
+        "22e1e3eb-961e-4cde-af64-1dfc2515dd20": "option_3",
+        "81a983a1-655b-46a7-b9fe-cdf2ac96d6de": "option_3"
+      },
+      "archetype": "The Diplomat",
+      "summary": "Demonstra uma abordagem equilibrada e resoluta face a desafios, priorizando soluções práticas com sensibilidade às necessidades alheias. Organiza-se eficientemente sob pressão e comunica com empatia em situações tensas.",
+      "traits": [
+        {
+          "category": "Leadership",
+          "description": "Não avaliado - sem perguntas nesta área",
+          "score": -1
+        },
+        {
+          "category": "Communication",
+          "description": "Comunicação clara e empática, valida emoções e propõe ações concretas para resolver conflitos",
+          "score": 80
+        },
+        {
+          "category": "Teamwork",
+          "description": "Não avaliado - sem perguntas nesta área",
+          "score": -1
+        },
+        {
+          "category": "Problem Solving",
+          "description": "Aborda problemas com pragmatismo e estrutura, dividindo tarefas complexas em ações executáveis",
+          "score": 85
+        },
+        {
+          "category": "Adaptability",
+          "description": "Reorganiza prioridades dinamicamente para cumprir objetivos concorrentes",
+          "score": 75
+        }
+      ],
+      "strengths": [
+        "Gestão eficaz de tempo sob pressão",
+        "Empatia na resolução de conflitos",
+        "Pragmatismo na execução de tarefas"
+      ],
+      "areasToExplore": [
+        "Liderança em contextos de equipa",
+        "Estratégias de colaboração"
+      ],
+      "cultureFitScore": 78,
+      "cultureFitNotes": "Análise interna: O candidato demonstra forte alinhamento com Rigor e Dedicação (organização meticulosa de prazos) e Transparência Total (abordagem direta ao conflito com validação honesta). Revela Compromisso com o Resultado ao priorizar a entrega ao cliente sem descurar responsabilidades académicas. Não há elementos para avaliar Inovação e Criatividade nas respostas fornecidas.",
+      "createdAt": "2026-01-21T22:17:05.512Z"
+    },
+    {
+      "id": "55ae6b7f-a6d6-457f-a76f-b017f03d6fe2",
+      "candidateId": "3bb7b403-7b5d-42be-ad80-871842bcffa8",
+      "status": "READY",
+      "answers": {
+        "22e1e3eb-961e-4cde-af64-1dfc2515dd20": "option_3",
+        "81a983a1-655b-46a7-b9fe-cdf2ac96d6de": "option_3"
+      },
+      "archetype": "The Detail-Oriented Analyst",
+      "summary": "Teste 5 excels at careful examination and structured problem-solving. They bring precision and thoroughness to every task, ensuring high-quality outcomes.",
+      "traits": [
+        {
+          "category": "Leadership",
+          "description": "Shows strong initiative and natural leadership qualities",
+          "score": 82
+        },
+        {
+          "category": "Communication",
+          "description": "Effective communicator who values clarity",
+          "score": 69
+        },
+        {
+          "category": "Teamwork",
+          "description": "Works well with others and respects team dynamics",
+          "score": 56
+        },
+        {
+          "category": "Problem Solving",
+          "description": "Exceptional analytical skills with creative solutions",
+          "score": 93
+        },
+        {
+          "category": "Adaptability",
+          "description": "Thrives in changing environments and embraces new challenges",
+          "score": 80
+        }
+      ],
+      "strengths": [
+        "Creative solutions",
+        "Team motivation",
+        "Quick learning"
+      ],
+      "areasToExplore": [
+        "Developing communication skills",
+        "Developing teamwork skills"
+      ],
+      "cultureFitScore": 76,
+      "cultureFitNotes": "[Mock Analysis] Based on simulated analysis, Teste 5 shows strong alignment with IJC values. Key strengths in problem solving and leadership.",
+      "createdAt": "2026-01-21T22:28:04.070Z"
+    },
+    {
+      "id": "bc9e726c-2385-4cde-adce-aec738dad3b5",
+      "candidateId": "09970bdf-0c84-4806-9389-60ee9dc43268",
+      "status": "READY",
+      "answers": {
+        "22e1e3eb-961e-4cde-af64-1dfc2515dd20": "option_3",
+        "81a983a1-655b-46a7-b9fe-cdf2ac96d6de": "option_3"
+      },
+      "archetype": "The Detail-Oriented Analyst",
+      "summary": "Teste 5 excels at careful examination and structured problem-solving. They bring precision and thoroughness to every task, ensuring high-quality outcomes.",
+      "traits": [
+        {
+          "category": "Leadership",
+          "description": "Shows strong initiative and natural leadership qualities",
+          "score": 82
+        },
+        {
+          "category": "Communication",
+          "description": "Effective communicator who values clarity",
+          "score": 69
+        },
+        {
+          "category": "Teamwork",
+          "description": "Works well with others and respects team dynamics",
+          "score": 56
+        },
+        {
+          "category": "Problem Solving",
+          "description": "Exceptional analytical skills with creative solutions",
+          "score": 93
+        },
+        {
+          "category": "Adaptability",
+          "description": "Thrives in changing environments and embraces new challenges",
+          "score": 80
+        }
+      ],
+      "strengths": [
+        "Creative solutions",
+        "Team motivation",
+        "Quick learning"
+      ],
+      "areasToExplore": [
+        "Developing communication skills",
+        "Developing teamwork skills"
+      ],
+      "cultureFitScore": 76,
+      "cultureFitNotes": "[Mock Analysis] Based on simulated analysis, Teste 5 shows strong alignment with IJC values. Key strengths in problem solving and leadership.",
+      "createdAt": "2026-01-21T22:28:04.127Z"
+    },
+    {
+      "id": "0302de3f-46ad-458d-8089-fb8ff6674cdc",
+      "candidateId": "354cd64c-bcb2-44e3-9858-03af7b8135d3",
+      "status": "READY",
+      "answers": {
+        "22e1e3eb-961e-4cde-af64-1dfc2515dd20": "option_3",
+        "81a983a1-655b-46a7-b9fe-cdf2ac96d6de": "option_3"
+      },
+      "archetype": "The Detail-Oriented Analyst",
+      "summary": "teste6 excels at careful examination and structured problem-solving. They bring precision and thoroughness to every task, ensuring high-quality outcomes.",
+      "traits": [
+        {
+          "category": "Leadership",
+          "description": "Shows strong initiative and natural leadership qualities",
+          "score": 82
+        },
+        {
+          "category": "Communication",
+          "description": "Effective communicator who values clarity",
+          "score": 69
+        },
+        {
+          "category": "Teamwork",
+          "description": "Works well with others and respects team dynamics",
+          "score": 56
+        },
+        {
+          "category": "Problem Solving",
+          "description": "Exceptional analytical skills with creative solutions",
+          "score": 93
+        },
+        {
+          "category": "Adaptability",
+          "description": "Thrives in changing environments and embraces new challenges",
+          "score": 80
+        }
+      ],
+      "strengths": [
+        "Creative solutions",
+        "Team motivation",
+        "Quick learning"
+      ],
+      "areasToExplore": [
+        "Developing communication skills",
+        "Developing teamwork skills"
+      ],
+      "cultureFitScore": 76,
+      "cultureFitNotes": "[Mock Analysis] Based on simulated analysis, teste6 shows strong alignment with IJC values. Key strengths in problem solving and leadership.",
+      "createdAt": "2026-01-21T22:31:33.022Z"
+    },
+    {
+      "id": "0b2a1ea0-e22f-4a10-bb98-cda76b69f288",
+      "candidateId": "9840abd0-bc45-480c-aa69-606da5f2b37e",
+      "status": "READY",
+      "answers": {
+        "22e1e3eb-961e-4cde-af64-1dfc2515dd20": "option_3",
+        "81a983a1-655b-46a7-b9fe-cdf2ac96d6de": "option_3"
+      },
+      "archetype": "The Detail-Oriented Analyst",
+      "summary": "teste6 excels at careful examination and structured problem-solving. They bring precision and thoroughness to every task, ensuring high-quality outcomes.",
+      "traits": [
+        {
+          "category": "Leadership",
+          "description": "Shows strong initiative and natural leadership qualities",
+          "score": 82
+        },
+        {
+          "category": "Communication",
+          "description": "Effective communicator who values clarity",
+          "score": 69
+        },
+        {
+          "category": "Teamwork",
+          "description": "Works well with others and respects team dynamics",
+          "score": 56
+        },
+        {
+          "category": "Problem Solving",
+          "description": "Exceptional analytical skills with creative solutions",
+          "score": 93
+        },
+        {
+          "category": "Adaptability",
+          "description": "Thrives in changing environments and embraces new challenges",
+          "score": 80
+        }
+      ],
+      "strengths": [
+        "Creative solutions",
+        "Team motivation",
+        "Quick learning"
+      ],
+      "areasToExplore": [
+        "Developing communication skills",
+        "Developing teamwork skills"
+      ],
+      "cultureFitScore": 76,
+      "cultureFitNotes": "[Mock Analysis] Based on simulated analysis, teste6 shows strong alignment with IJC values. Key strengths in problem solving and leadership.",
+      "createdAt": "2026-01-21T22:31:33.220Z"
+    },
+    {
+      "id": "d0bff0d9-949a-4a49-91db-eb84d95d2e77",
+      "candidateId": "cad01a19-d2c0-4ba3-a018-1911d18c5c04",
+      "status": "READY",
+      "answers": {
+        "22e1e3eb-961e-4cde-af64-1dfc2515dd20": "option_3",
+        "81a983a1-655b-46a7-b9fe-cdf2ac96d6de": "option_3"
+      },
+      "archetype": "The Detail-Oriented Analyst",
+      "summary": "teste7 excels at careful examination and structured problem-solving. They bring precision and thoroughness to every task, ensuring high-quality outcomes.",
+      "traits": [
+        {
+          "category": "Leadership",
+          "description": "Shows strong initiative and natural leadership qualities",
+          "score": 82
+        },
+        {
+          "category": "Communication",
+          "description": "Effective communicator who values clarity",
+          "score": 69
+        },
+        {
+          "category": "Teamwork",
+          "description": "Works well with others and respects team dynamics",
+          "score": 56
+        },
+        {
+          "category": "Problem Solving",
+          "description": "Exceptional analytical skills with creative solutions",
+          "score": 93
+        },
+        {
+          "category": "Adaptability",
+          "description": "Thrives in changing environments and embraces new challenges",
+          "score": 80
+        }
+      ],
+      "strengths": [
+        "Creative solutions",
+        "Team motivation",
+        "Quick learning"
+      ],
+      "areasToExplore": [
+        "Developing communication skills",
+        "Developing teamwork skills"
+      ],
+      "cultureFitScore": 76,
+      "cultureFitNotes": "[Mock Analysis] Based on simulated analysis, teste7 shows strong alignment with IJC values. Key strengths in problem solving and leadership.",
+      "createdAt": "2026-01-21T22:36:27.803Z"
+    },
+    {
+      "id": "2a655da9-6676-46b2-88cc-f3fbaadfd9e6",
+      "candidateId": "a232c7bf-1fdf-4b30-af23-9e4e28b54a60",
+      "status": "READY",
+      "answers": {
+        "22e1e3eb-961e-4cde-af64-1dfc2515dd20": "option_3",
+        "81a983a1-655b-46a7-b9fe-cdf2ac96d6de": "option_3"
+      },
+      "archetype": "The Detail-Oriented Analyst",
+      "summary": "teste7 excels at careful examination and structured problem-solving. They bring precision and thoroughness to every task, ensuring high-quality outcomes.",
+      "traits": [
+        {
+          "category": "Leadership",
+          "description": "Shows strong initiative and natural leadership qualities",
+          "score": 82
+        },
+        {
+          "category": "Communication",
+          "description": "Effective communicator who values clarity",
+          "score": 69
+        },
+        {
+          "category": "Teamwork",
+          "description": "Works well with others and respects team dynamics",
+          "score": 56
+        },
+        {
+          "category": "Problem Solving",
+          "description": "Exceptional analytical skills with creative solutions",
+          "score": 93
+        },
+        {
+          "category": "Adaptability",
+          "description": "Thrives in changing environments and embraces new challenges",
+          "score": 80
+        }
+      ],
+      "strengths": [
+        "Creative solutions",
+        "Team motivation",
+        "Quick learning"
+      ],
+      "areasToExplore": [
+        "Developing communication skills",
+        "Developing teamwork skills"
+      ],
+      "cultureFitScore": 76,
+      "cultureFitNotes": "[Mock Analysis] Based on simulated analysis, teste7 shows strong alignment with IJC values. Key strengths in problem solving and leadership.",
+      "createdAt": "2026-01-21T22:36:28.008Z"
+    },
+    {
+      "id": "b55c8f39-cc4b-43ff-833d-556760cdfaee",
+      "candidateId": "c44529d9-3a93-45d4-b4dc-d3c3bb62a58e",
+      "status": "READY",
+      "answers": {
+        "22e1e3eb-961e-4cde-af64-1dfc2515dd20": "option_3",
+        "81a983a1-655b-46a7-b9fe-cdf2ac96d6de": "option_3"
+      },
+      "archetype": "The Detail-Oriented Analyst",
+      "summary": "teste8 excels at careful examination and structured problem-solving. They bring precision and thoroughness to every task, ensuring high-quality outcomes.",
+      "traits": [
+        {
+          "category": "Leadership",
+          "description": "Shows strong initiative and natural leadership qualities",
+          "score": 82
+        },
+        {
+          "category": "Communication",
+          "description": "Effective communicator who values clarity",
+          "score": 69
+        },
+        {
+          "category": "Teamwork",
+          "description": "Works well with others and respects team dynamics",
+          "score": 56
+        },
+        {
+          "category": "Problem Solving",
+          "description": "Exceptional analytical skills with creative solutions",
+          "score": 93
+        },
+        {
+          "category": "Adaptability",
+          "description": "Thrives in changing environments and embraces new challenges",
+          "score": 80
+        }
+      ],
+      "strengths": [
+        "Creative solutions",
+        "Team motivation",
+        "Quick learning"
+      ],
+      "areasToExplore": [
+        "Developing communication skills",
+        "Developing teamwork skills"
+      ],
+      "cultureFitScore": 76,
+      "cultureFitNotes": "[Mock Analysis] Based on simulated analysis, teste8 shows strong alignment with IJC values. Key strengths in problem solving and leadership.",
+      "createdAt": "2026-01-21T22:39:09.187Z"
+    },
+    {
+      "id": "c84e4a90-acb5-4ffc-a0f2-8cec52184ba5",
+      "candidateId": "db8fbf6b-20f5-44d0-b114-41a8030e2483",
+      "status": "READY",
+      "answers": {
+        "22e1e3eb-961e-4cde-af64-1dfc2515dd20": "option_3",
+        "81a983a1-655b-46a7-b9fe-cdf2ac96d6de": "option_3"
+      },
+      "archetype": "The Detail-Oriented Analyst",
+      "summary": "teste8 excels at careful examination and structured problem-solving. They bring precision and thoroughness to every task, ensuring high-quality outcomes.",
+      "traits": [
+        {
+          "category": "Leadership",
+          "description": "Shows strong initiative and natural leadership qualities",
+          "score": 82
+        },
+        {
+          "category": "Communication",
+          "description": "Effective communicator who values clarity",
+          "score": 69
+        },
+        {
+          "category": "Teamwork",
+          "description": "Works well with others and respects team dynamics",
+          "score": 56
+        },
+        {
+          "category": "Problem Solving",
+          "description": "Exceptional analytical skills with creative solutions",
+          "score": 93
+        },
+        {
+          "category": "Adaptability",
+          "description": "Thrives in changing environments and embraces new challenges",
+          "score": 80
+        }
+      ],
+      "strengths": [
+        "Creative solutions",
+        "Team motivation",
+        "Quick learning"
+      ],
+      "areasToExplore": [
+        "Developing communication skills",
+        "Developing teamwork skills"
+      ],
+      "cultureFitScore": 76,
+      "cultureFitNotes": "[Mock Analysis] Based on simulated analysis, teste8 shows strong alignment with IJC values. Key strengths in problem solving and leadership.",
+      "createdAt": "2026-01-21T22:39:09.262Z"
+    },
+    {
+      "id": "191984a4-af47-48aa-8acf-68fb84a1c239",
+      "candidateId": "a5de98b6-7bde-48d2-aa98-101f74e14a4b",
+      "status": "READY",
+      "answers": {
+        "22e1e3eb-961e-4cde-af64-1dfc2515dd20": "option_3",
+        "81a983a1-655b-46a7-b9fe-cdf2ac96d6de": "option_3"
+      },
+      "archetype": "The Detail-Oriented Analyst",
+      "summary": "9 excels at careful examination and structured problem-solving. They bring precision and thoroughness to every task, ensuring high-quality outcomes.",
+      "traits": [
+        {
+          "category": "Leadership",
+          "description": "Shows strong initiative and natural leadership qualities",
+          "score": 82
+        },
+        {
+          "category": "Communication",
+          "description": "Effective communicator who values clarity",
+          "score": 69
+        },
+        {
+          "category": "Teamwork",
+          "description": "Works well with others and respects team dynamics",
+          "score": 56
+        },
+        {
+          "category": "Problem Solving",
+          "description": "Exceptional analytical skills with creative solutions",
+          "score": 93
+        },
+        {
+          "category": "Adaptability",
+          "description": "Thrives in changing environments and embraces new challenges",
+          "score": 80
+        }
+      ],
+      "strengths": [
+        "Creative solutions",
+        "Team motivation",
+        "Quick learning"
+      ],
+      "areasToExplore": [
+        "Developing communication skills",
+        "Developing teamwork skills"
+      ],
+      "cultureFitScore": 76,
+      "cultureFitNotes": "[Mock Analysis] Based on simulated analysis, 9 shows strong alignment with IJC values. Key strengths in problem solving and leadership.",
+      "createdAt": "2026-01-21T22:40:44.077Z"
+    },
+    {
+      "id": "de6b8996-d4df-4880-9d88-0a307cad5a03",
+      "candidateId": "5e99c6b3-4c6b-44bb-88cd-eae347ac3b9b",
+      "status": "READY",
+      "answers": {
+        "22e1e3eb-961e-4cde-af64-1dfc2515dd20": "option_3",
+        "81a983a1-655b-46a7-b9fe-cdf2ac96d6de": "option_3"
+      },
+      "archetype": "The Detail-Oriented Analyst",
+      "summary": "9 excels at careful examination and structured problem-solving. They bring precision and thoroughness to every task, ensuring high-quality outcomes.",
+      "traits": [
+        {
+          "category": "Leadership",
+          "description": "Shows strong initiative and natural leadership qualities",
+          "score": 82
+        },
+        {
+          "category": "Communication",
+          "description": "Effective communicator who values clarity",
+          "score": 69
+        },
+        {
+          "category": "Teamwork",
+          "description": "Works well with others and respects team dynamics",
+          "score": 56
+        },
+        {
+          "category": "Problem Solving",
+          "description": "Exceptional analytical skills with creative solutions",
+          "score": 93
+        },
+        {
+          "category": "Adaptability",
+          "description": "Thrives in changing environments and embraces new challenges",
+          "score": 80
+        }
+      ],
+      "strengths": [
+        "Creative solutions",
+        "Team motivation",
+        "Quick learning"
+      ],
+      "areasToExplore": [
+        "Developing communication skills",
+        "Developing teamwork skills"
+      ],
+      "cultureFitScore": 76,
+      "cultureFitNotes": "[Mock Analysis] Based on simulated analysis, 9 shows strong alignment with IJC values. Key strengths in problem solving and leadership.",
+      "createdAt": "2026-01-21T22:40:44.279Z"
+    },
+    {
+      "id": "52e22901-7f1f-49b6-ab87-98f18a3b4f51",
+      "candidateId": "0d3feed7-8004-42bc-97e8-fdf1e0cff8d9",
+      "status": "READY",
+      "answers": {
+        "22e1e3eb-961e-4cde-af64-1dfc2515dd20": "option_3",
+        "81a983a1-655b-46a7-b9fe-cdf2ac96d6de": "option_3"
+      },
+      "archetype": "The Detail-Oriented Analyst",
+      "summary": "a excels at careful examination and structured problem-solving. They bring precision and thoroughness to every task, ensuring high-quality outcomes.",
+      "traits": [
+        {
+          "category": "Leadership",
+          "description": "Shows strong initiative and natural leadership qualities",
+          "score": 82
+        },
+        {
+          "category": "Communication",
+          "description": "Effective communicator who values clarity",
+          "score": 69
+        },
+        {
+          "category": "Teamwork",
+          "description": "Works well with others and respects team dynamics",
+          "score": 56
+        },
+        {
+          "category": "Problem Solving",
+          "description": "Exceptional analytical skills with creative solutions",
+          "score": 93
+        },
+        {
+          "category": "Adaptability",
+          "description": "Thrives in changing environments and embraces new challenges",
+          "score": 80
+        }
+      ],
+      "strengths": [
+        "Creative solutions",
+        "Team motivation",
+        "Quick learning"
+      ],
+      "areasToExplore": [
+        "Developing communication skills",
+        "Developing teamwork skills"
+      ],
+      "cultureFitScore": 76,
+      "cultureFitNotes": "[Mock Analysis] Based on simulated analysis, a shows strong alignment with IJC values. Key strengths in problem solving and leadership.",
+      "createdAt": "2026-01-21T22:48:25.124Z"
+    },
+    {
+      "id": "71f18e5b-fd89-4d86-995a-6ee5d16b1220",
+      "candidateId": "4e33ecf5-5bd4-477e-8e37-d8137f699916",
+      "status": "READY",
+      "answers": {
+        "22e1e3eb-961e-4cde-af64-1dfc2515dd20": "option_3",
+        "81a983a1-655b-46a7-b9fe-cdf2ac96d6de": "option_3"
+      },
+      "archetype": "The Detail-Oriented Analyst",
+      "summary": "a excels at careful examination and structured problem-solving. They bring precision and thoroughness to every task, ensuring high-quality outcomes.",
+      "traits": [
+        {
+          "category": "Leadership",
+          "description": "Shows strong initiative and natural leadership qualities",
+          "score": 82
+        },
+        {
+          "category": "Communication",
+          "description": "Effective communicator who values clarity",
+          "score": 69
+        },
+        {
+          "category": "Teamwork",
+          "description": "Works well with others and respects team dynamics",
+          "score": 56
+        },
+        {
+          "category": "Problem Solving",
+          "description": "Exceptional analytical skills with creative solutions",
+          "score": 93
+        },
+        {
+          "category": "Adaptability",
+          "description": "Thrives in changing environments and embraces new challenges",
+          "score": 80
+        }
+      ],
+      "strengths": [
+        "Creative solutions",
+        "Team motivation",
+        "Quick learning"
+      ],
+      "areasToExplore": [
+        "Developing communication skills",
+        "Developing teamwork skills"
+      ],
+      "cultureFitScore": 76,
+      "cultureFitNotes": "[Mock Analysis] Based on simulated analysis, a shows strong alignment with IJC values. Key strengths in problem solving and leadership.",
+      "createdAt": "2026-01-21T22:48:25.178Z"
+    },
+    {
+      "id": "2d4f1e1d-9642-4766-b906-2a9974ed56b7",
+      "candidateId": "328417c3-38b7-41f8-af5d-0d77256c56f0",
+      "status": "READY",
+      "answers": {
+        "22e1e3eb-961e-4cde-af64-1dfc2515dd20": "option_3",
+        "81a983a1-655b-46a7-b9fe-cdf2ac96d6de": "option_3"
+      },
+      "archetype": "The Executor",
+      "summary": "O candidato demonstra uma abordagem focada em resultados, priorizando a entrega de trabalhos de alta qualidade dentro de prazos apertados. Ele também mostra capacidade de lidar com conflitos de forma calma e profissional. Sua abordagem é prática e orientada para a resolução de problemas.",
+      "traits": [
+        {
+          "category": "Leadership",
+          "description": "Não há evidências suficientes para avaliar habilidades de liderança",
+          "score": -1
+        },
+        {
+          "category": "Communication",
+          "description": "Comunicação eficaz e objetiva, capaz de lidar com situações de conflito de forma calma",
+          "score": 80
+        },
+        {
+          "category": "Teamwork",
+          "description": "Não avaliado - sem perguntas nesta área",
+          "score": -1
+        },
+        {
+          "category": "Problem Solving",
+          "description": "Abordagem prática e focada em resultados, capaz de gerenciar tempo de forma eficaz para atender a demandas urgentes",
+          "score": 85
+        },
+        {
+          "category": "Adaptability",
+          "description": "Demonstra flexibilidade ao gerenciar múltiplas demandas, como estudo e trabalho, de forma eficaz",
+          "score": 65
+        }
+      ],
+      "strengths": [
+        "Capacidade de gerenciar tempo de forma eficaz",
+        "Comunicação eficaz em situações de conflito",
+        "Foco em resultados"
+      ],
+      "areasToExplore": [
+        "Desenvolvimento de habilidades de liderança",
+        "Trabalho em equipe"
+      ],
+      "cultureFitScore": 78,
+      "cultureFitNotes": "Análise interna: O candidato demonstra alinhamento com os pilares de Rigor e Dedicação, ao priorizar a entrega de trabalhos de alta qualidade, e Compromisso com o Resultado, ao focar em atender às demandas dos clientes. No entanto, não há evidências suficientes para avaliar sua capacidade de inovação e criatividade, ou transparência total, mas sua abordagem prática e focada em resultados sugere um potencial para se adaptar a esses pilares.",
+      "createdAt": "2026-01-21T22:50:29.619Z"
+    },
+    {
+      "id": "49048ff2-7a5a-432d-9bd7-68879eeda4e5",
+      "candidateId": "af51a0ec-ebf4-4270-81fe-0086d2eff18f",
+      "status": "READY",
+      "answers": {
+        "22e1e3eb-961e-4cde-af64-1dfc2515dd20": "option_3",
+        "81a983a1-655b-46a7-b9fe-cdf2ac96d6de": "option_3"
+      },
+      "archetype": "The Executor",
+      "summary": "O candidato demonstra ser resultados-focado e orientado para a ação, como evidenciado pela sua capacidade de gerenciar o tempo de forma eficaz e priorizar tarefas. Além disso, mostra habilidades de resolução de conflitos, buscando entender e validar as frustrações do cliente. Sua abordagem é prática e direta, visando entregar resultados de qualidade.",
+      "traits": [
+        {
+          "category": "Leadership",
+          "description": "Não há evidências suficientes para avaliar habilidades de liderança",
+          "score": -1
+        },
+        {
+          "category": "Communication",
+          "description": "Comunicação eficaz e objetiva, capaz de validar as necessidades do cliente",
+          "score": 80
+        },
+        {
+          "category": "Teamwork",
+          "description": "Não avaliado - sem perguntas nesta área",
+          "score": -1
+        },
+        {
+          "category": "Problem Solving",
+          "description": "Abordagem prática e direta para resolver problemas, priorizando a entrega de resultados",
+          "score": 85
+        },
+        {
+          "category": "Adaptability",
+          "description": "Demonstra flexibilidade ao gerenciar o tempo e priorizar tarefas em situações de pressão",
+          "score": 65
+        }
+      ],
+      "strengths": [
+        "Capacidade de gerenciar o tempo de forma eficaz",
+        "Habilidades de resolução de conflitos",
+        "Orientação para resultados"
+      ],
+      "areasToExplore": [
+        "Desenvolvimento de habilidades de liderança",
+        "Trabalho em equipe"
+      ],
+      "cultureFitScore": 78,
+      "cultureFitNotes": "Análise interna: As respostas do candidato demonstram alinhamento com os pilares de Compromisso com o Resultado e Rigor e Dedicação, pois prioriza a entrega de resultados de qualidade e gerencia o tempo de forma eficaz. No entanto, não há evidências suficientes para avaliar seu alinhamento com os pilares de Inovação e Criatividade e Transparência Total.",
+      "createdAt": "2026-01-21T22:50:34.525Z"
+    }
+  ]
+}

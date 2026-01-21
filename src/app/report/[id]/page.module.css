@@ -1,0 +1,230 @@
+.container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 3rem 1rem;
+    background: #fff;
+    color: #1a1a1a;
+}
+
+.reportCard {
+    background: white;
+    width: 100%;
+    max-width: 900px;
+    padding: 2.5rem 3rem;
+}
+
+/* Header */
+.header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.title {
+    font-size: 1.75rem;
+    font-weight: 600;
+    color: #1a1a1a;
+    margin: 0;
+    flex: 1;
+}
+
+.preparedDate {
+    font-size: 0.85rem;
+    color: #666;
+    margin: 0.25rem 0 0 0;
+}
+
+.divider {
+    height: 1px;
+    background: #e5e5e5;
+    margin: 1.5rem 0;
+}
+
+/* Intro Section */
+.introSection {
+    margin-bottom: 2.5rem;
+}
+
+.introText {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: #333;
+    margin-bottom: 1rem;
+}
+
+.disclaimer {
+    font-size: 0.8rem;
+    line-height: 1.6;
+    color: #888;
+    font-style: italic;
+}
+
+/* KEY STRENGTHS Section */
+.strengthsSection {
+    margin-bottom: 2.5rem;
+}
+
+.sectionTitle {
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    color: #666;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #e5e5e5;
+}
+
+.strengthsList {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.strengthItem {
+    display: flex;
+    gap: 1rem;
+    padding: 1rem 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.strengthItem:last-child {
+    border-bottom: none;
+}
+
+.strengthCheck {
+    width: 24px;
+    height: 24px;
+    background: linear-gradient(135deg, #a855f7, #ec4899);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.75rem;
+    font-weight: bold;
+    flex-shrink: 0;
+    margin-top: 0.1rem;
+}
+
+.strengthContent {
+    flex: 1;
+}
+
+.strengthName {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin: 0 0 0.35rem 0;
+    letter-spacing: 0.02em;
+}
+
+.strengthDescription {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #555;
+    margin: 0;
+}
+
+/* Areas for Growth Section */
+.areasSection {
+    margin-bottom: 2rem;
+}
+
+.areasList {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.areaItem {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    padding: 0.75rem 0;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.areaArrow {
+    color: #f59e0b;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+/* Actions */
+.actions {
+    margin-top: 2rem;
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+}
+
+.printBtn {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 0.6rem 1.25rem;
+    border-radius: 0.375rem;
+    font-weight: 500;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: background 0.15s;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.printBtn:hover {
+    background: var(--primary-dark);
+}
+
+.homeLink {
+    color: #666;
+    text-decoration: none;
+    font-size: 0.875rem;
+}
+
+.homeLink:hover {
+    text-decoration: underline;
+}
+
+/* Print styles */
+@media print {
+    .container {
+        padding: 0;
+        background: white;
+    }
+
+    .reportCard {
+        box-shadow: none;
+        padding: 0;
+    }
+
+    .actions {
+        display: none;
+    }
+
+    .header button {
+        display: none;
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .reportCard {
+        padding: 1.5rem;
+    }
+
+    .title {
+        font-size: 1.35rem;
+    }
+
+    .header {
+        flex-direction: column;
+    }
+}

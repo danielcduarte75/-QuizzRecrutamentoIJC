@@ -1,0 +1,29 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = "file:./dev.db"
+}
+
+model Candidate {
+  id        String   @id @default(uuid())
+  name      String
+  email     String   @unique
+  createdAt DateTime @default(now())
+  report    Report?
+}
+
+model Report {
+  id          String    @id @default(uuid())
+  candidateId String    @unique
+  candidate   Candidate @relation(fields: [candidateId], references: [id])
+  status      String    // "PENDING", "READY"
+  scoreMap    String    // JSON string of scores
+  archetype   String    // "Leader", "Collaborator", etc.
+  unlocksAt   DateTime? // Optional: For future implementation of delay
+}
